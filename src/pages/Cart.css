@@ -1,0 +1,147 @@
+.cart-page {
+  background: #f6f6f6;
+  min-height: 100vh;
+  font-family: "Inter", sans-serif;
+}
+
+.cart-header {
+  background: linear-gradient(135deg, #0b3d1a, #0f6b2f);
+  padding: 60px 80px;
+  color: white;
+}
+
+.cart-header h1 {
+  font-size: 56px;
+  margin: 0;
+}
+
+.cart-card {
+  background: white;
+  margin: -40px auto 60px;
+  width: 85%;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.cart-table-header,
+.cart-row {
+  display: grid;
+  grid-template-columns: 3fr 1fr 1fr 1fr;
+  align-items: center;
+}
+
+.cart-table-header {
+  font-weight: 600;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.cart-row {
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.product {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.product img {
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  background: #f0f0f0;
+}
+
+.product h4 {
+  margin: 0;
+}
+
+.product p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #777;
+}
+
+.price {
+  font-weight: 600;
+}
+
+.qty {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.qty button {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  border: none;
+  background: #e8f5e9;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.row-total {
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.remove {
+  color: red;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.cart-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.shipping h4 {
+  margin-bottom: 10px;
+}
+
+.shipping label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.summary {
+  width: 260px;
+}
+
+.summary div {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.summary .total {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.checkout {
+  width: 100%;
+  padding: 12px;
+  background: #0a66ff;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.checkout:hover {
+  background: #0b5ed7;
+}

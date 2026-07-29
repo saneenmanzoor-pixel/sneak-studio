@@ -1,0 +1,138 @@
+/* Section */
+.featured-section {
+  padding: 80px 220px;
+  background: #f2f2f2;
+}
+
+/* Header */
+.featured-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.featured-header h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #111;
+}
+
+.view-all-btn {
+  background: #333;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Grid */
+.featured-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* Card */
+.sneaker-card {
+  background: #eaeaea;
+  border-radius: 25px;
+  padding: 25px;
+  position: relative;
+  overflow: hidden;
+  transition: 0.3s ease;
+}
+
+.sneaker-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Background Circle */
+.sneaker-bg-circle {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  position: absolute;
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+/* Sneaker Image */
+.sneaker-img {
+  width: 180px;
+  display: block;
+  margin: auto;
+  position: relative;
+  z-index: 2;
+  transform: rotate(-20deg);
+}
+
+/* Info */
+.sneaker-info {
+  margin-top: 20px;
+}
+
+.sneaker-category {
+  font-size: 13px;
+  color: #777;
+  font-weight: 700;
+}
+
+.sneaker-info h3 {
+  font-size: 25px;
+  font-weight: 600;
+  margin: 4px 0;
+}
+
+.sneaker-colors {
+  font-size: 13px;
+  font-weight: 700;
+  color: #888;
+}
+
+/* Bottom Row */
+.sneaker-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.sneaker-price {
+  font-size: 26px;
+  font-weight: 700;
+  color: #111;
+}
+
+/* Buy Button */
+.buy-btn {
+  background: #1e73ff;
+  color: white;
+  border: none;
+  padding: 12px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.buy-btn:hover {
+  background: #0b5ed7;
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .featured-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .featured-grid {
+    grid-template-columns: 1fr;
+  }
+}
